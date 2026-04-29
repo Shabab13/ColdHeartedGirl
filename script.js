@@ -1,15 +1,13 @@
 const lyrics = [
     { speaker: 'boy', text: "Cold-hearted girl, don't hurt me like this anymore" },
-    { speaker: 'boy', text: "I'm waiting by, waiting by your outside door" },
-    { speaker: 'girl', text: "You gotta go away, go away, go away" },
-    { speaker: 'girl', text: "You gotta go away, go away, go away" },
-    { speaker: 'girl', text: "I don't wanna see you anymore" },
-    { speaker: 'boy', text: "I'm just a boy, I don't know anything" },
-    { speaker: 'girl', text: "I'm just a girl, who's tired of putting up with you" },
-    { speaker: 'boy', text: "Oh baby, baby, please, don't tell me this is the end" },
-    { speaker: 'girl', text: "You gotta go away, go away, go away" },
-    { speaker: 'girl', text: "You gotta go away, go away, go away" },
-    { speaker: 'girl', text: "I don't wanna see you anymore" },
+    { speaker: 'boy', text: "I'm waitin' right outside your door Sayin Baby, can we talk?" },
+    { speaker: 'girl', text: "Stupid boy You keep on beggin' but I won't let you in" },
+    { speaker: 'girl', text: "You keep on cryin' but you know what you did I'll never let you back in" },
+    { speaker: 'girl', text: "Go away, go away Go away, go away, go away Go away, go away, go away" },
+    { speaker: 'girl', text: "Don't come back here anymore Go away" },
+    { speaker: 'boy', text: "It was at this point I realised I don't like this song" },
+    { speaker: 'boy', text: "Let mi innnnnn. Don't tell me to go away!" },
+    { speaker: 'boy', text: "Don't tell me to go away and not come back!!!!" },
     { speaker: 'end' }
 ];
 
